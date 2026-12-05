@@ -1,0 +1,10 @@
+# environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# data (raw dataset is ~33M rows; only the small processed sample is committed)
+data/raw/
+*.zip
+*.csv
