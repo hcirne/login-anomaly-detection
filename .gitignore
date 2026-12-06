@@ -8,3 +8,8 @@ __pycache__/
 data/raw/
 *.zip
 *.csv
+!reports/*.csv
+
+# notebook working files (sample cache, export bundle)
+work/
+_bundle/
