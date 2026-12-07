@@ -1,0 +1,15 @@
+model,train roc_auc,train f1,val roc_auc,val f1,test roc_auc,test f1
+Dummy (most frequent),0.5,0.0,0.5,0.0,0.5,0.0
+Logistic Regression @0.5,0.8917,0.1367,0.8683,0.1312,0.8545,0.1194
+Logistic Regression @tuned,0.8917,0.4538,0.8683,0.4647,0.8545,0.4384
+Decision tree (full),0.9945,0.844,0.6896,0.2915,0.6805,0.2728
+Decision tree (pruned) @0.5,0.8913,0.1685,0.8653,0.1408,0.8508,0.131
+Decision tree (pruned) @tuned,0.8913,0.4587,0.8653,0.4663,0.8508,0.4401
+Random Forest @0.5,0.9077,0.1583,0.8704,0.1407,0.8571,0.1215
+Random Forest @tuned,0.9077,0.4609,0.8704,0.4668,0.8571,0.4406
+XGBoost @0.5,0.9067,0.1826,0.8731,0.1564,0.8579,0.1339
+XGBoost @tuned,0.9067,0.4657,0.8731,0.4674,0.8579,0.4405
+XGBoost (selected features) @0.5,0.9044,0.1819,0.8732,0.1573,0.8576,0.132
+XGBoost (selected features) @tuned,0.9044,0.4649,0.8732,0.4678,0.8576,0.4403
+FINAL @2FA threshold,0.9044,0.4649,0.8732,0.4678,0.8576,0.4403
+FINAL @Block threshold,0.9044,0.2258,0.8732,0.1944,0.8576,0.1638
