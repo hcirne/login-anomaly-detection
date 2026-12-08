@@ -320,9 +320,9 @@ Country is by far the most important feature (permutation importance ~0.25), fol
 ## 11. Team and task division
 
 | member | responsibilities |
-
-## 12. Credits
-Data: S. Wiefling, P. R. Jørgensen, S. Thunem, L. Lo Iacono. *Pump Up Password Security! Evaluating and Enhancing Risk-Based Authentication on a Real-World Large-Scale Online Service.* ACM Transactions on Privacy and Security, 2022. doi: [10.1145/3546069](https://doi.org/10.1145/3546069). Dataset: [Zenodo record 6782156](https://zenodo.org/records/6782156), CC BY 4.0.
 |---|---|
 | **Mariana Naumenko** | problem statement, data loading and sampling, cleaning, EDA, feature engineering, time split, preprocessing pipeline, evaluation helpers, baseline (Dummy + Logistic Regression), clustering, test evaluation |
 | **Henrique Cirne** | decision trees and bias-variance analysis, ensembles (Random Forest, XGBoost) and tuning, feature selection, final model choice and thresholds, diagnostics (errors, leakage, ATO, partial dependence), export, Streamlit app and deployment |
+
+## 12. Credits
+Data: S. Wiefling, P. R. Jørgensen, S. Thunem, L. Lo Iacono. *Pump Up Password Security! Evaluating and Enhancing Risk-Based Authentication on a Real-World Large-Scale Online Service.* ACM Transactions on Privacy and Security, 2022. doi: [10.1145/3546069](https://doi.org/10.1145/3546069). Dataset: [Zenodo record 6782156](https://zenodo.org/records/6782156), CC BY 4.0.
